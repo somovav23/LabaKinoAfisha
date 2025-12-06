@@ -24,7 +24,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Адрес:"
+            android:text="@string/cinema_address"
             android:textColor="#FF0000"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -42,7 +42,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Телефон:"
+            android:text="@string/cinema_phone"
             android:textColor="#FF0000"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -60,7 +60,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Режим работы:"
+            android:text="@string/working_hours"
             android:textColor="#FF0000"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -78,7 +78,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="О кинотеатре:"
+            android:text="@string/about_cinema"
             android:textColor="#FF0000"
             android:textSize="16sp"
             android:textStyle="bold"

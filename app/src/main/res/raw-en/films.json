@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Oppenheimer",
+    "description": "The story of the creation of the atomic bomb and the fate of Robert Oppenheimer",
+    "genre": "History, Biography, Drama",
+    "duration": 180,
+    "poster": "poster_oppenheimer",
+    "rating": 8.5
+  },
+  {
+    "id": 2,
+    "title": "Now You See Me 3",
+    "description": "Brilliant illusionists pull off the most daring heists of the century",
+    "genre": "Thriller, Crime",
+    "duration": 129,
+    "poster": "poster_nowyouseeme",
+    "rating": 6.8
+  },
+  {
+    "id": 3,
+    "title": "Dune: Part Two",
+    "description": "Paul Atreides unites with the Fremen to take revenge on his family",
+    "genre": "Science Fiction, Adventure",
+    "duration": 166,
+    "poster": "poster_dune",
+    "rating": 8.9
+  },
+  {
+    "id": 4,
+    "title": "Avengers: Endgame",
+    "description": "The remaining Avengers try to fix the consequences of Thanos' actions",
+    "genre": "Action, Science Fiction",
+    "duration": 181,
+    "poster": "poster_avengers",
+    "rating": 8.4
+  },
+  {
+    "id": 5,
+    "title": "The Gentlemen",
+    "description": "An American drug lord tries to sell his business to a London clan",
+    "genre": "Crime, Action",
+    "duration": 113,
+    "poster": "poster_gentlemen",
+    "rating": 7.8
+  }
+]

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Movie Guide Obninsk</string>
+    <string name="app_title">Movie Guide Obninsk</string>
+    <string name="cinema_name">Cinema N</string>
+    <string name="contacts_button">CINEMA CONTACTS</string>
+    <string name="film_genre">Genre</string>
+    <string name="film_duration">min</string>
+    <string name="film_rating">Rating</string>
+    <string name="sessions_title">Sessions:</string>
+    <string name="available_seats">Available seats</string>
+    <string name="purchase_tickets">Purchase Tickets</string>
+    <string name="ticket_price">Ticket price</string>
+    <string name="number_of_tickets">Number of tickets</string>
+    <string name="total_cost">Total cost</string>
+    <string name="seats_left">Seats left</string>
+    <string name="pay_button">PAY</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="electronic_ticket">ELECTRONIC TICKET</string>
+    <string name="tickets_count">Tickets</string>
+    <string name="amount">Amount</string>
+    <string name="close_button">CLOSE</string>
+    <string name="cinema_address">Address:</string>
+    <string name="cinema_phone">Phone:</string>
+    <string name="working_hours">Working hours:</string>
+    <string name="about_cinema">About cinema:</string>
+    <string name="language_eng">ENG</string>
+    <string name="language_ru">RU</string>
+    <string name="currency_rub">RUB</string>
+    <string name="language_switch_desc">Switch language</string>
+    <string name="qr_code_desc">QR code of tickets</string>
+</resources>

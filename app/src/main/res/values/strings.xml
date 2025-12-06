@@ -1,3 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Киноафиша Обнинск</string>
+    <string name="app_title">Киноафиша Обнинск</string>
+    <string name="cinema_name">Кинотеатр N</string>
+    <string name="contacts_button">КОНТАКТЫ КИНОТЕАТРА</string>
+    <string name="film_genre">Жанр</string>
+    <string name="film_duration">мин</string>
+    <string name="film_rating">Рейтинг</string>
+    <string name="sessions_title">Сеансы:</string>
+    <string name="available_seats">Свободных мест</string>
+    <string name="purchase_tickets">Покупка билетов</string>
+    <string name="ticket_price">Цена за билет</string>
+    <string name="number_of_tickets">Количество билетов</string>
+    <string name="total_cost">Общая стоимость</string>
+    <string name="seats_left">Осталось мест</string>
+    <string name="pay_button">ОПЛАТИТЬ</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="electronic_ticket">ЭЛЕКТРОННЫЙ БИЛЕТ</string>
+    <string name="tickets_count">Билетов</string>
+    <string name="amount">Сумма</string>
+    <string name="close_button">ЗАКРЫТЬ</string>
+    <string name="cinema_address">Адрес:</string>
+    <string name="cinema_phone">Телефон:</string>
+    <string name="working_hours">Режим работы:</string>
+    <string name="about_cinema">О кинотеатре:</string>
+    <string name="language_eng">ENG</string>
+    <string name="language_ru">RU</string>
+    <string name="currency_rub">руб</string>
+    <string name="language_switch_desc">Переключить язык</string>
+    <string name="qr_code_desc">QR код билета</string>
 </resources>

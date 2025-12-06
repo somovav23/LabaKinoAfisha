@@ -10,7 +10,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="ЭЛЕКТРОННЫЙ БИЛЕТ"
+        android:text="@string/electronic_ticket"
         android:textColor="#FF0000"
         android:textSize="24sp"
         android:textStyle="bold"
@@ -55,12 +55,14 @@
         android:textSize="16sp"
         android:gravity="center"/>
 
-    <View
+    <ImageView
+        android:id="@+id/qrCodeImage"
         android:layout_width="200dp"
         android:layout_height="200dp"
-        android:background="#FFFFFF"
         android:layout_marginTop="32dp"
-        android:layout_marginBottom="32dp"/>
+        android:layout_marginBottom="32dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/qr_code_desc"/>
 
     <TextView
         android:layout_width="match_parent"
@@ -75,7 +77,7 @@
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="ЗАКРЫТЬ"
+        android:text="@string/close_button"
         android:onClick="onCloseQR"
         android:backgroundTint="#FF0000"
         android:textColor="#FFFFFF"
